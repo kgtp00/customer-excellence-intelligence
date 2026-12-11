@@ -1,8 +1,237 @@
 {
   "feed_type": "unreviewed_metadata_only",
-  "generated_on": "2026-12-10",
+  "generated_on": "2026-12-11",
   "warning": "Discovery date is not article publication date. Links are unreviewed and contain no verified findings.",
   "items": [
+    {
+      "source": "Indegene",
+      "title": "Commercial QR Code Marketing Strategies for Pharma Omnichannel Engagement",
+      "url": "https://www.indegene.com/insights/reports/qr-code-marketing-strategy-pharma",
+      "topics": [
+        "Content & Omnichannel"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Your budget often isn’t too small. It may be misallocated.",
+      "url": "https://across.health/resources/expert-insights/your-budget-often-isnt-too-small-it-may-be-misallocated",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Which is more important for good NPS ratings – brand attributes or CX?",
+      "url": "https://across.health/resources/expert-insights/which-is-more-important-for-good-nps-ratings-brand-attributes-or-cx",
+      "topics": [
+        "Customer Strategy & Journeys"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Understanding uneven growth: how Navigator365™ Benchmark insights helped explain market share gaps",
+      "url": "https://across.health/resources/expert-insights/understanding-uneven-growth-how-navigator365-benchmark-insights-helped-explain-market-share-gaps",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "The average ROI is a fiction no one should act on",
+      "url": "https://across.health/resources/expert-insights/the-average-roi-is-a-fiction-no-one-should-act-on",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Searching for the ultimate KPI for HCP customer experience in biopharma",
+      "url": "https://across.health/resources/expert-insights/searching-for-the-ultimate-kpi-for-hcp-customer-experience-in-biopharma",
+      "topics": [
+        "Customer Strategy & Journeys"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Omnichannel isn’t an addition. It’s a multiplication.",
+      "url": "https://across.health/resources/expert-insights/omnichannel-isnt-an-addition-its-a-multiplication",
+      "topics": [
+        "Content & Omnichannel"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Marketing mix modelling is back. Beware of the blind spots.",
+      "url": "https://across.health/resources/expert-insights/marketing-mix-modelling-pharma-blind-spots",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Is my number good? Why external benchmarking in pharma still falls short.",
+      "url": "https://across.health/resources/expert-insights/is-my-number-good-why-external-benchmarking-in-pharma-still-falls-short",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "How to identify actionable and impactful benchmarking KPIs",
+      "url": "https://across.health/resources/expert-insights/how-to-identify-actionable-and-impactful-benchmarking-kpis",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "How to bridge the CX perception gap through robust external benchmarking",
+      "url": "https://across.health/resources/expert-insights/how-to-bridge-the-cx-perception-gap-through-robust-external-benchmarking",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "How competitive benchmarking drives customer experience, customer loyalty and market share growth",
+      "url": "https://across.health/resources/expert-insights/how-competitive-benchmarking-drives-customer-experience-customer-loyalty-and-market-share-growth",
+      "topics": [
+        "Customer Strategy & Journeys"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "From answers to insight: the MSL’s next chapter as AI joins the conversation",
+      "url": "https://across.health/resources/expert-insights/from-answers-to-insight-the-msls-next-chapter-as-ai-joins-the-conversation",
+      "topics": [
+        "AI & Transformation"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "External benchmarking: where the rubber hits the road… strategic execution and continuous improvements",
+      "url": "https://across.health/resources/expert-insights/external-benchmarking-where-the-rubber-hits-the-road-strategic-execution-and-continuous-improvements",
+      "topics": [
+        "Processes & Operations"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Effectiveness vs Efficiency – You can’t out-optimize a bad allocation",
+      "url": "https://across.health/resources/expert-insights/effectiveness-vs-efficiency-you-cant-out-optimize-a-bad-allocation",
+      "topics": [
+        "Processes & Operations"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Driving biopharma brand success with benchmarking insights and collaborative action",
+      "url": "https://across.health/resources/expert-insights/driving-biopharma-brand-success-with-benchmarking-insights-and-collaborative-action",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Does a higher NPS lead to market share growth?",
+      "url": "https://across.health/resources/expert-insights/does-a-higher-nps-lead-to-market-share-growth",
+      "topics": [
+        "Customer Strategy & Journeys"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Beyond reach and impact: the omnichannel blindspot holding brands back",
+      "url": "https://across.health/resources/expert-insights/beyond-reach-and-impact-the-omnichannel-blindspot-holding-brands-back",
+      "topics": [
+        "Content & Omnichannel"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
+      "source": "Across Health",
+      "title": "Benchmarking pharma brands: best practices for meaningful competitive insights",
+      "url": "https://across.health/resources/expert-insights/benchmarking-pharma-brands-best-practices-for-meaningful-competitive-insights",
+      "topics": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
     {
       "source": "Veeva",
       "title": "Summarize and Identity Key Information in Safety Documents with Vault AI",
@@ -11,7 +240,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -24,7 +253,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -37,7 +266,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -50,7 +279,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -63,7 +292,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -77,7 +306,7 @@
         "Content & Omnichannel"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -90,7 +319,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -103,7 +332,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -116,7 +345,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -129,7 +358,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -142,7 +371,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -155,7 +384,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -169,7 +398,7 @@
         "Processes & Operations"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -183,7 +412,7 @@
         "Customer Strategy & Journeys"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -196,7 +425,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -209,7 +438,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -222,7 +451,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -235,7 +464,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -248,7 +477,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -261,7 +490,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -272,7 +501,7 @@
       "url": "https://www.veeva.com/resources/uncovering-treatment-barriers-at-scale-through-commercial-evidence",
       "topics": [],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -285,21 +514,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
-      "publication_date": null,
-      "publication_date_status": "unverified",
-      "review_status": "unreviewed_metadata_only"
-    },
-    {
-      "source": "Indegene",
-      "title": "Omnichannel Maximizing Pharma Congress Impact Through Strategic Social Intelligence",
-      "url": "https://www.indegene.com/insights/reports/maximizing-congress-social-listening-in-pharma",
-      "topics": [
-        "Content & Omnichannel",
-        "Events & Engagement"
-      ],
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -313,7 +528,7 @@
         "Content & Omnichannel"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -327,7 +542,7 @@
         "Processes & Operations"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -340,7 +555,7 @@
         "AI & Transformation"
       ],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
@@ -351,7 +566,7 @@
       "url": "https://www.indegene.com/insights/reports/optimizing-patient-recruitment-in-clinical-trials",
       "topics": [],
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "publication_date": null,
       "publication_date_status": "unverified",
       "review_status": "unreviewed_metadata_only"
