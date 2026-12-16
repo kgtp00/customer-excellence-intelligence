@@ -4,6 +4,17 @@
   "warning": "Discovery date is not article publication date. Links are unreviewed and contain no verified findings.",
   "items": [
     {
+      "source": "Indegene",
+      "title": "Clinical Medical Affairs Rewired: Turning evidence into patient impact",
+      "url": "https://www.indegene.com/insights/reports/medical-affairs-evidence-generation",
+      "topics": [],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "publication_date": null,
+      "publication_date_status": "unverified",
+      "review_status": "unreviewed_metadata_only"
+    },
+    {
       "source": "Veeva",
       "title": "Speed Up Medical Review with AI",
       "url": "https://www.veeva.com/resources/speed-up-medical-review-with-ai",
